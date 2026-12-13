@@ -1,6 +1,6 @@
 import { createSeedState } from '../data/seed'
 
-export const STORAGE_KEY = 'skillproof.v1'
+export const STORAGE_KEY = 'skillproof.v2'
 
 function isValidState(value) {
   if (!value || typeof value !== 'object') return false
